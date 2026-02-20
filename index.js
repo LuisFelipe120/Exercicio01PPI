@@ -14,9 +14,10 @@ server.get('/',(requisicao,resposta)=>{
     const  sexo = requisicao.query.sexo;
     const ano = 2026;
     let salarioNew = 0;
+
     let reajuste;
     let cal;
-    let salariofinal;
+    let salariofinal =0;
     if(idade<=16 || salario_base <=0 || anoContratacao<1960 || matricula<=0){    
      return resposta.send(`
               <!DOCTYPE html>
